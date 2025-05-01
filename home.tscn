@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://bak0l76r4usvj"]
+[gd_scene load_steps=3 format=3 uid="uid://bak0l76r4usvj"]
 
 [ext_resource type="FontFile" uid="uid://bwvvsjxyy6qvm" path="res://assets/OldEnglishGothicPixelRegular-ow2Bo.ttf" id="1_sisqx"]
+[ext_resource type="FontFile" uid="uid://uejhkowjrw4s" path="res://assets/WoodDragon-4BaxY.ttf" id="2_nv38x"]
 
 [node name="Control" type="Control"]
 layout_mode = 3
@@ -34,9 +35,11 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -143.0
-offset_top = -33.0
+offset_top = 2.0
 offset_right = 148.0
-offset_bottom = 59.0
+offset_bottom = 94.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_nv38x")
+theme_override_font_sizes/font_size = 50
 text = "Start"
