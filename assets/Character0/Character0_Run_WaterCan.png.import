@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ct3al5e6uglo1"
-path="res://.godot/imported/Character0_Run_WaterCan.png-d2296a3df277e2a8405a636e16742b46.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://giho4y2bycfh"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Run_WaterCan.png"
-dest_files=["res://.godot/imported/Character0_Run_WaterCan.png-d2296a3df277e2a8405a636e16742b46.ctex"]
 
 [params]
 

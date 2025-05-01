@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcsphxt7p5ldo"
-path="res://.godot/imported/Character0_SitHoldingTool_Showel.png-acbb4cc47b81abca2b309348cea6262f.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://chdbrgq7qpbuf"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_SitHoldingTool_Showel.png"
-dest_files=["res://.godot/imported/Character0_SitHoldingTool_Showel.png-acbb4cc47b81abca2b309348cea6262f.ctex"]
 
 [params]
 

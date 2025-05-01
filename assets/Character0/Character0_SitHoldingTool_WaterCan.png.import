@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blmlcku6qoyxs"
-path="res://.godot/imported/Character0_SitHoldingTool_WaterCan.png-46a5f5f2e1a8a903abe60ca66fc93d86.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://d22yysa6yufkw"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_SitHoldingTool_WaterCan.png"
-dest_files=["res://.godot/imported/Character0_SitHoldingTool_WaterCan.png-46a5f5f2e1a8a903abe60ca66fc93d86.ctex"]
 
 [params]
 

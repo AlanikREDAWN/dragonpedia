@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnwa2bx3cpsfj"
-path="res://.godot/imported/Character0_InteractHoldingTool_Sword.png-3a2d4bf578a358a6dcb5e1f6d6e3400a.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://ba53r2j5qlp0n"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_InteractHoldingTool_Sword.png"
-dest_files=["res://.godot/imported/Character0_InteractHoldingTool_Sword.png-3a2d4bf578a358a6dcb5e1f6d6e3400a.ctex"]
 
 [params]
 

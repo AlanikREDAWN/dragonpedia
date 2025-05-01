@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mbcv2hknseue"
-path="res://.godot/imported/Character0_Run.png-50113f6dbbdcff5daa033bcccca19e59.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://bsa68s7f60jgb"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Run.png"
-dest_files=["res://.godot/imported/Character0_Run.png-50113f6dbbdcff5daa033bcccca19e59.ctex"]
 
 [params]
 

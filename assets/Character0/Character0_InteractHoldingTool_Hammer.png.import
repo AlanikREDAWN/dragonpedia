@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5i6hwhxk06vx"
-path="res://.godot/imported/Character0_InteractHoldingTool_Hammer.png-3e218ecbe65efddcaea0f1d8345815ba.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://keo2l4pgjiwe"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_InteractHoldingTool_Hammer.png"
-dest_files=["res://.godot/imported/Character0_InteractHoldingTool_Hammer.png-3e218ecbe65efddcaea0f1d8345815ba.ctex"]
 
 [params]
 

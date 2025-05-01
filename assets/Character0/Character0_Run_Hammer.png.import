@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcfei72b8fxqa"
-path="res://.godot/imported/Character0_Run_Hammer.png-879510b115522fa66d38f1e41e84edfd.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://cjqf3jeip56t2"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Run_Hammer.png"
-dest_files=["res://.godot/imported/Character0_Run_Hammer.png-879510b115522fa66d38f1e41e84edfd.ctex"]
 
 [params]
 

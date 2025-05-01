@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dejjpy6hm6n7e"
-path="res://.godot/imported/Character0_Swing_PickAxe.png-fbe13928f960e59a894c946d66d4bc8f.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://cutverg7tpigt"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Swing_PickAxe.png"
-dest_files=["res://.godot/imported/Character0_Swing_PickAxe.png-fbe13928f960e59a894c946d66d4bc8f.ctex"]
 
 [params]
 

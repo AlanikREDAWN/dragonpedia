@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6xv8u2u64f1"
-path="res://.godot/imported/Character0_SitHoldingTool_Fishingpole.png-17da3ee9cfc8c9fdcd02987dfc50d1b7.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://cbkh7xygwwrbp"
+valid=false
 
 [deps]
 
 source_file="res://assets/Character0/Character0_SitHoldingTool_Fishingpole.png"
-dest_files=["res://.godot/imported/Character0_SitHoldingTool_Fishingpole.png-17da3ee9cfc8c9fdcd02987dfc50d1b7.ctex"]
 
 [params]
 
