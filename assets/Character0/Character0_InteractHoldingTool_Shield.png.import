@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcvam60vsbkj"
-valid=false
+uid="uid://bou1orxlco5sj"
+path="res://.godot/imported/Character0_InteractHoldingTool_Shield.png-4d663a2defc46276f5902d12ff414bfd.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_InteractHoldingTool_Shield.png"
+dest_files=["res://.godot/imported/Character0_InteractHoldingTool_Shield.png-4d663a2defc46276f5902d12ff414bfd.ctex"]
 
 [params]
 

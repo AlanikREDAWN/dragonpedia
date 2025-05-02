@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bh0x4efjn2rrq"
-valid=false
+uid="uid://cpp3x73sbxe8i"
+path="res://.godot/imported/Character0_SwordAttack.png-72070eee9bf0c43850d1c8dfa8d32fe2.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_SwordAttack.png"
+dest_files=["res://.godot/imported/Character0_SwordAttack.png-72070eee9bf0c43850d1c8dfa8d32fe2.ctex"]
 
 [params]
 

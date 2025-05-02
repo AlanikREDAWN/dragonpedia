@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxteq15ly2on2"
-valid=false
+uid="uid://cynn6gprvcxxv"
+path="res://.godot/imported/Character0_Walk.png-108a52951c7da1290701b54c97c717d9.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Walk.png"
+dest_files=["res://.godot/imported/Character0_Walk.png-108a52951c7da1290701b54c97c717d9.ctex"]
 
 [params]
 

@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci4fe3rnynt3d"
-valid=false
+uid="uid://clxd7o271ecv5"
+path="res://.godot/imported/Character0_WalkHoldingTool_Silver.png-dfab7f0cec543c0f24356104de7a75d0.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_WalkHoldingTool_Silver.png"
+dest_files=["res://.godot/imported/Character0_WalkHoldingTool_Silver.png-dfab7f0cec543c0f24356104de7a75d0.ctex"]
 
 [params]
 

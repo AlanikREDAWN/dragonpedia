@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbknw4unf07nf"
-valid=false
+uid="uid://bpep1tegfl1pm"
+path="res://.godot/imported/Character0_Swing.png-ccb6f0c2e0a977272b78685e6636e22a.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Swing.png"
+dest_files=["res://.godot/imported/Character0_Swing.png-ccb6f0c2e0a977272b78685e6636e22a.ctex"]
 
 [params]
 

@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dn55ajsud2132"
-valid=false
+uid="uid://b2hife74b7mxi"
+path="res://.godot/imported/Character0_Run_Sword.png-c99b696cb443b47dba83d8b5fd45a02d.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Run_Sword.png"
+dest_files=["res://.godot/imported/Character0_Run_Sword.png-c99b696cb443b47dba83d8b5fd45a02d.ctex"]
 
 [params]
 

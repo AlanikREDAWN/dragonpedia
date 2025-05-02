@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://37ik00vwbna3"
-valid=false
+uid="uid://dm46t5ikojpvp"
+path="res://.godot/imported/Character0_InteractHoldingTool_WaterCan.png-e7236d32d47baaf39081ddf98f86d414.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_InteractHoldingTool_WaterCan.png"
+dest_files=["res://.godot/imported/Character0_InteractHoldingTool_WaterCan.png-e7236d32d47baaf39081ddf98f86d414.ctex"]
 
 [params]
 

@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0uqot3bgoh47"
-valid=false
+uid="uid://byr0hv61go5rc"
+path="res://.godot/imported/Character0_WalkHoldingTool_Showel.png-41645be998d9e2142bcd4287a9b0ad24.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_WalkHoldingTool_Showel.png"
+dest_files=["res://.godot/imported/Character0_WalkHoldingTool_Showel.png-41645be998d9e2142bcd4287a9b0ad24.ctex"]
 
 [params]
 

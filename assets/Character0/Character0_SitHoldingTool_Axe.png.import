@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4eoq26tq6p6d"
-valid=false
+uid="uid://d16y5ekgfsfr3"
+path="res://.godot/imported/Character0_SitHoldingTool_Axe.png-5f9ef7000f1d589f6280283a55b77aff.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_SitHoldingTool_Axe.png"
+dest_files=["res://.godot/imported/Character0_SitHoldingTool_Axe.png-5f9ef7000f1d589f6280283a55b77aff.ctex"]
 
 [params]
 

@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbvm5oxcua2t4"
-valid=false
+uid="uid://4s8v5yoiu2tu"
+path="res://.godot/imported/Character0_Swing_Axe.png-54052688e5b1370d574d911ffd28e315.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_Swing_Axe.png"
+dest_files=["res://.godot/imported/Character0_Swing_Axe.png-54052688e5b1370d574d911ffd28e315.ctex"]
 
 [params]
 

@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blygoyg3t6q0s"
-valid=false
+uid="uid://dk4a6y4o8q7rf"
+path="res://.godot/imported/Character0_SitHoldingTool_Pickaxe.png-cc3990e8ac140f224f7dee5462d91ab0.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_SitHoldingTool_Pickaxe.png"
+dest_files=["res://.godot/imported/Character0_SitHoldingTool_Pickaxe.png-cc3990e8ac140f224f7dee5462d91ab0.ctex"]
 
 [params]
 

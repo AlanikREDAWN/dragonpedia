@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvb62kcorht4n"
-valid=false
+uid="uid://bmahonwjogqbp"
+path="res://.godot/imported/Character0_WalkHoldingTool_Axe.png-6966d248cc69bf50d8312744afdeadb9.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/Character0/Character0_WalkHoldingTool_Axe.png"
+dest_files=["res://.godot/imported/Character0_WalkHoldingTool_Axe.png-6966d248cc69bf50d8312744afdeadb9.ctex"]
 
 [params]
 
