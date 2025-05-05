@@ -1,4 +1,7 @@
 extends Node
 
-signal identify0109_started(character_name, lvl)
-signal identify0109_finished()
+signal identify_started(character_name, dragonNumber)
+signal identify_finished()
+var totalDragons = 2
+var dragonsIdentified = 0
+var currentDragon = null

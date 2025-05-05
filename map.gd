@@ -8,4 +8,4 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	$player/Camera2D/Label.text = "Dragons Identified: %s/%s" %[EventHandler.dragonsIdentified, EventHandler.totalDragons]
