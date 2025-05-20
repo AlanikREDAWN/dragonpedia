@@ -1,6 +1,8 @@
 extends Area2D
 
 @onready var tilemapWater = $"../../../../../TileMapWater"
+@onready var iceCollision = $"."
+#var velocity = Vector2()
 #const WATER_ATLAS_COORDS = Vector2i(4, 10)
 #const ICE_ATLAS_COORDS = Vector2i(6, 2)
 #const TILE_SOURCE_ID = 0
@@ -15,14 +17,17 @@ extends Area2D
 	#if current_source_id == TILE_SOURCE_ID and current_atlas_coords == WATER_ATLAS_COORDS:
 		#tilemapWater.set_cell(layer, cell, TILE_SOURCE_ID, ICE_ATLAS_COORDS)
 # Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	#tilemapWater.collision_enabled = false
-	tilemapWater.use_kinematic_bodies = true
+#func _ready() -> void:
+	##tilemapWater.collision_enabled = false
+	#tilemapWater.use_kinematic_bodies = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+#func _process(delta: float) -> void:
+	#pass
+	
+#func _physics_process(delta: float) -> void:
+	#var collision = move_and_collide
 
 #func _physics_process(delta: float) -> void:
 	#freeze_tile()
@@ -67,5 +72,59 @@ func _process(delta: float) -> void:
 	##tilemapWater.set_cell(tile_position)
 	#print(tile_position)
 	#tilemapWater.erase_cell(tile_position)
-	if body.is_in_group("ice"):
-		tilemapWater.clear()
+	#if body.is_in_group("ice"):
+		#tilemapWater.clear()
+		
+		
+#func _physics_process(delta):
+	#if $RayCast2D.is_colliding():
+		#print("colliding")
+		#var collision_point = $RayCast2D.get_collision_point()
+		#var cell = tilemapWater.local_to_map(collision_point) / 2
+		#var tile_data = tilemapWater.get_cell_tile_data(cell)
+#
+		#if tile_data and tile_data.get_custom_data("type") == "water":
+			#print("raycast hit water tile")
+
+#func _physics_process(delta):
+	#if $RayCast2D.is_colliding():
+		##print("colliding")
+		#var collision_point = $RayCast2D.get_collision_point()
+		#var cell = tilemapWater.local_to_map(collision_point)
+		#var tile_data = tilemapWater.get_cell_tile_data(cell)
+		#
+		#if tile_data and tile_data.get_custom_data("type") == "water":
+			#print("raycast hit water tile")
+
+		#
+#func _physics_process(delta: float) -> void:
+	#var cell_pos = tilemapWater.local_to_map(iceCollision.global_position)
+	#var tile_id = tilemapWater.get_cell_source_id(cell_pos)
+	#
+	#if tile_id != -1:
+		#print("wow - on tile", tile_id)
+
+#func _physics_process(delta: float) -> void:
+	#if iceCollision.overlaps_body(tilemapWater):
+		#print("wow")
+		#
+	#for body in iceCollision.get_overlapping_bodies():
+		##if !body.is_in_group("player"):
+		#print("collisions!")
+			#
+	#if iceCollision.has_overlapping_bodies():
+		#print("collisions!")
+	
+			
+
+#func _on_area_entered(area: Area2D) -> void:
+	#var pos = tilemapWater.local_to_map(iceCollision.global_position)
+	#tilemapWater.erase_cell(pos)
+	#print(pos)
+#
+#
+#func _on_body_entered(body: Node2D) -> void:
+	#var pos = tilemapWater.local_to_map(iceCollision.global_position)
+	#var accuratePos = pos / 2
+	#tilemapWater.erase_cell(accuratePos)
+	#print(accuratePos)

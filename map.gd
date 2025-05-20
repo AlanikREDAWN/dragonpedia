@@ -1,9 +1,16 @@
 extends Node2D
+class_name gamemanager
+
+@onready var inputManager = $InputManager
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	if EventHandler.dragon0109 == true:
+		$dragon0109.queue_free()
+	if EventHandler.dragon0113 == true:
+		$dragon0113.queue_free()
+	$player/Camera2D/CanvasLayer/identify_dragon0109/Panel/identify_button.grab_focus()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

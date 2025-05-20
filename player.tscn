@@ -1,9 +1,9 @@
 [gd_scene load_steps=117 format=3 uid="uid://c0ysep3u4s68n"]
 
-[ext_resource type="Texture2D" uid="uid://d141xdu8huo03" path="res://assets/Character0/Character0_Damage.png" id="1_nksdt"]
-[ext_resource type="Texture2D" uid="uid://c7cqtur44wo7q" path="res://assets/Character0/Character0_Die.png" id="2_um5h5"]
-[ext_resource type="Texture2D" uid="uid://ctyrgjgi7vpaj" path="res://assets/Character0/Character0_Idle.png" id="3_7ou1d"]
-[ext_resource type="Texture2D" uid="uid://hu28383iowox" path="res://assets/Character0/Character0_Walk.png" id="4_yt141"]
+[ext_resource type="Texture2D" uid="uid://bl81vvr4q6hka" path="res://assets/Character0/Character0_Damage.png" id="1_nksdt"]
+[ext_resource type="Texture2D" uid="uid://bcevmhw3h0ry1" path="res://assets/Character0/Character0_Die.png" id="2_um5h5"]
+[ext_resource type="Texture2D" uid="uid://b6asw5kiabea" path="res://assets/Character0/Character0_Idle.png" id="3_7ou1d"]
+[ext_resource type="Texture2D" uid="uid://c2kyy7d0ihv7f" path="res://assets/Character0/Character0_Walk.png" id="4_yt141"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ghvoh"]
 atlas = ExtResource("1_nksdt")
@@ -887,7 +887,7 @@ height = 42.0
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.119565, 0.119565)
 sprite_frames = SubResource("SpriteFrames_qd8vd")
-animation = &"player_damage_back"
+animation = &"player_walk_back"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, 5)

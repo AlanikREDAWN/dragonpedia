@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://bxmoy0kp7p4ch"]
 
-[ext_resource type="Texture2D" uid="uid://bd5vmhnj6jhq6" path="res://assets/White Square.png" id="1_w8chf"]
+[ext_resource type="Texture2D" uid="uid://c7svmkb638cep" path="res://assets/White Square.png" id="1_w8chf"]
 
 [sub_resource type="Gradient" id="Gradient_mm1n5"]
 offsets = PackedFloat32Array(0, 0.364754, 0.680328, 1)

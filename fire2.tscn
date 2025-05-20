@@ -39,12 +39,12 @@ color_ramp = SubResource("GradientTexture1D_3lox6")
 
 [node name="fire_breath" type="Sprite2D"]
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+[node name="GPUParticles2Dfire" type="GPUParticles2D" parent="."]
 amount = 300
 process_material = SubResource("ParticleProcessMaterial_s2spx")
 lifetime = 2.0
 script = ExtResource("1_pyekn")
 
-[node name="Timer" type="Timer" parent="GPUParticles2D"]
+[node name="Timer" type="Timer" parent="GPUParticles2Dfire"]
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="GPUParticles2D"]
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="GPUParticles2Dfire"]

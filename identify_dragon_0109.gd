@@ -83,7 +83,8 @@ func _on_leave_button_pressed() -> void:
 	$myst.visible = false
 	$near_trees.visible = false
 	
-
+@onready var level1 = preload("res://level1.tscn").instantiate()
+@onready var level2 = preload("res://level2.tscn").instantiate()
 
 func _on_identify_button_pressed() -> void:
 	print_debug("identify button pressed")
@@ -102,11 +103,22 @@ func _on_identify_button_pressed() -> void:
 	if EventHandler.currentDragon == 0109:
 		$"../../../../dragon0109".queue_free()
 		EventHandler.currentDragon = null
+		EventHandler.dragon0109 = true
+		get_tree().change_scene_to_file("res://level1.tscn")
+		#get_parent().add_child(level1)
+		#get_parent().remove_child(self)
+		#self.get_parent().add_child(level1)
+		#get_parent().remove_child(self)
+
 	if EventHandler.currentDragon == 0113:
 		print_debug("making new dragon go away")
 		$"../../../../dragon0113".queue_free()
 		EventHandler.currentDragon = null
+		EventHandler.dragon0113 = true
 		print_debug("new dragon gone")
+		get_tree().change_scene_to_file("res://level2.tscn")
+		#get_parent().add_child(level1)
+		#get_parent().remove_child(self)
 	
 	
 	

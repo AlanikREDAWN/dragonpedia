@@ -39,12 +39,13 @@ color_ramp = SubResource("GradientTexture1D_ni3pk")
 
 [node name="ice" type="Sprite2D"]
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+[node name="GPUParticles2Dice" type="GPUParticles2D" parent="."]
 amount = 300
 process_material = SubResource("ParticleProcessMaterial_apjlh")
 lifetime = 2.0
+speed_scale = 3.0
 script = ExtResource("1_jdvu7")
 
-[node name="Timer" type="Timer" parent="GPUParticles2D"]
+[node name="Timer" type="Timer" parent="GPUParticles2Dice"]
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="GPUParticles2D"]
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="GPUParticles2Dice"]

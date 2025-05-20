@@ -1,0 +1,462 @@
+[gd_scene load_steps=20 format=4 uid="uid://bbbd7ymgcm8tk"]
+
+[ext_resource type="Script" path="res://level_2.gd" id="1_q47rr"]
+[ext_resource type="PackedScene" uid="uid://c0ysep3u4s68n" path="res://player.tscn" id="1_rt6ix"]
+[ext_resource type="Script" path="res://playerLevel.gd" id="2_k3sv5"]
+[ext_resource type="Script" path="res://hand_anchor.gd" id="3_jyt7u"]
+[ext_resource type="PackedScene" uid="uid://cjxjahh6ldes3" path="res://fire2.tscn" id="4_42tok"]
+[ext_resource type="Script" path="res://ice_collision.gd" id="5_tqd10"]
+[ext_resource type="PackedScene" uid="uid://b6iej7c8wrvv5" path="res://ice.tscn" id="6_rat5r"]
+[ext_resource type="Texture2D" uid="uid://dst1pkok8cvuh" path="res://assets/world_tileset.png" id="7_24ykh"]
+[ext_resource type="Script" path="res://tile_map_layer.gd" id="8_kk3wy"]
+[ext_resource type="Texture2D" uid="uid://c72hb0t84ma7j" path="res://assets/0113.png" id="9_w00ro"]
+[ext_resource type="Script" path="res://dragon_0113level.gd" id="10_olbtw"]
+[ext_resource type="Script" path="res://input_manager.gd" id="11_bpdnc"]
+[ext_resource type="Script" path="res://controller_manager.gd" id="12_k2w0w"]
+[ext_resource type="PackedScene" uid="uid://1jwgvmrydgvi" path="res://ice_block.tscn" id="13_rbavk"]
+[ext_resource type="PackedScene" uid="uid://deaeu1xrfqc74" path="res://water_block.tscn" id="15_hpgau"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aep37"]
+size = Vector2(60.8532, 164.775)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cseow"]
+texture = ExtResource("7_24ykh")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_froig"]
+physics_layer_0/collision_layer = 1
+sources/1 = SubResource("TileSetAtlasSource_cseow")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_70oh3"]
+radius = 62.0322
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_q47rr")
+
+[node name="player" parent="." groups=["player"] instance=ExtResource("1_rt6ix")]
+z_index = 1
+y_sort_enabled = true
+rotation = -0.00395171
+script = ExtResource("2_k3sv5")
+
+[node name="HandAnchor" type="Node2D" parent="player"]
+position = Vector2(0, -4)
+script = ExtResource("3_jyt7u")
+
+[node name="fire" type="Node2D" parent="player/HandAnchor" groups=["fire"]]
+visible = false
+
+[node name="fire_breath" parent="player/HandAnchor/fire" groups=["fire"] instance=ExtResource("4_42tok")]
+rotation = -0.0142887
+
+[node name="fireCollision" type="Area2D" parent="player/HandAnchor/fire/fire_breath" groups=["fire"]]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("5_tqd10")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player/HandAnchor/fire/fire_breath/fireCollision" groups=["fire"]]
+position = Vector2(93.2797, 0.493878)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_aep37")
+
+[node name="RayCast2D" type="RayCast2D" parent="player/HandAnchor/fire/fire_breath/fireCollision"]
+visible = false
+position = Vector2(0, 4)
+rotation = 0.00395171
+enabled = false
+target_position = Vector2(241, 0)
+collision_mask = 32767
+hit_from_inside = true
+collide_with_areas = true
+
+[node name="ice" type="Node2D" parent="player/HandAnchor" groups=["ice"]]
+visible = false
+
+[node name="ice" parent="player/HandAnchor/ice" groups=["ice"] instance=ExtResource("6_rat5r")]
+
+[node name="iceCollision" type="Area2D" parent="player/HandAnchor/ice/ice" groups=["ice"]]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("5_tqd10")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player/HandAnchor/ice/ice/iceCollision" groups=["ice"]]
+position = Vector2(91.6231, 0.367535)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_aep37")
+
+[node name="RayCast2D" type="RayCast2D" parent="player/HandAnchor/ice/ice/iceCollision"]
+visible = false
+position = Vector2(0, 4)
+rotation = 0.00395171
+enabled = false
+target_position = Vector2(241, 0)
+collision_mask = 32767
+hit_from_inside = true
+collide_with_areas = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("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AAAiABMAAQAAAAAAAAAjABMAAQAAAAAAAAAAAAQAAQABAAEAAAABAAQAAQABAAEAAAACAAQAAQABAAEAAAADAAQAAQABAAEAAAAEAAQAAQABAAEAAAAFAAQAAQABAAEAAAAGAAQAAQABAAEAAAAHAAQAAQABAAEAAAAIAAQAAQABAAEAAAAJAAQAAQABAAEAAAAKAAQAAQABAAEAAAAQAAQAAQABAAEAAAARAAQAAQABAAEAAAASAAQAAQABAAEAAAATAAQAAQABAAEAAAAUAAQAAQABAAEAAAAVAAQAAQABAAEAAAAWAAQAAQABAAEAAAAXAAQAAQABAAEAAAAYAAQAAQABAAAAAAAYAAUAAQABAAAAAAAYAAYAAQABAAAAAAAYAAcAAQABAAAAAAAYAAgAAQABAAAAAAAYAAkAAQABAAAAAAAYAAoAAQABAAAAAAAYAAsAAQABAAAAAAAYAAwAAQABAAAAAAAYAA0AAQABAAAAAAAYAA4AAQABAAAAAAAYAA8AAQABAAAAAAAYABAAAQABAAAAAAAYABEAAQABAAAAAAAYABIAAQABAAAAAAASAAkAAQABAAAAAAARAAkAAQABAAAAAAAQAAkAAQABAAAAAAAPAAkAAQABAAAAAAAOAAkAAQABAAAAAAANAAkAAQABAAAAAAAMAAkAAQABAAAAAAALAAkAAQABAAAAAAAKAAkAAQABAAAAAAAJAAkAAQABAAAAAAAIAAkAAQABAAAAAAAHAAkAAQABAAAAAAAGAAkAAQABAAAAAAAFAAkAAQABAAAAAAASAAoAAQABAAAAAAASAAsAAQABAAAAAAASAAwAAQABAAAAAAASAA0AAQABAAAAAAASAA4AAQABAAAAAAASAA8AAQABAAAAAAASABAAAQABAAAAAAASABEAAQABAAAAAAASABIAAQABAAAAAAAEABIAAQABAAAAAAAEABEAAQABAAAAAAAEABAAAQABAAAAAAAEAA8AAQABAAAAAAAEAA4AAQABAAAAAAAEAA0AAQABAAAAAAAEAAwAAQABAAAAAAAFAAwAAQABAAAAAAAGAAwAAQABAAAAAAAHAAwAAQABAAAAAAAIAAwAAQABAAAAAAAJAAwAAQABAAAAAAAKAAwAAQABAAAAAAALAAwAAQABAAAAAAAMAAwAAQABAAAAAAANAAwAAQABAAAAAAAOAAwAAQABAAAAAAADAAwAAQABAAAAAAACAAwAAQABAAAAAAA=")
+tile_set = SubResource("TileSet_froig")
+script = ExtResource("8_kk3wy")
+
+[node name="dragon0113" type="Area2D" parent="."]
+position = Vector2(283, 560)
+script = ExtResource("10_olbtw")
+
+[node name="Sprite2D" type="Sprite2D" parent="dragon0113"]
+texture = ExtResource("9_w00ro")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dragon0113"]
+shape = SubResource("CircleShape2D_70oh3")
+
+[node name="InputManager" type="Node" parent="."]
+script = ExtResource("11_bpdnc")
+
+[node name="ControllerManager" type="Node" parent="InputManager"]
+script = ExtResource("12_k2w0w")
+
+[node name="iceBlock" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(495, 143)
+
+[node name="iceBlock2" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(463, 143)
+
+[node name="iceBlock3" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(431, 143)
+
+[node name="iceBlock4" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(399, 143)
+
+[node name="iceBlock5" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(367, 143)
+
+[node name="iceBlock6" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(815, 143)
+
+[node name="iceBlock7" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(847, 143)
+
+[node name="iceBlock8" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(879, 143)
+
+[node name="iceBlock9" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(911, 143)
+
+[node name="iceBlock10" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(943, 143)
+
+[node name="iceBlock11" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(975, 143)
+
+[node name="iceBlock12" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(1007, 143)
+
+[node name="iceBlock13" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(1039, 143)
+
+[node name="iceBlock14" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(1071, 143)
+
+[node name="iceBlock15" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(1103, 143)
+
+[node name="iceBlock16" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(1135, 143)
+
+[node name="iceBlock17" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(144, 304)
+
+[node name="iceBlock18" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(112, 304)
+
+[node name="iceBlock19" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(80, 304)
+
+[node name="iceBlock20" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(48, 304)
+
+[node name="iceBlock21" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(16, 304)
+
+[node name="iceBlock22" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(624, 304)
+
+[node name="iceBlock23" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(656, 304)
+
+[node name="iceBlock24" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(688, 304)
+
+[node name="iceBlock25" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(720, 304)
+
+[node name="iceBlock26" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(752, 304)
+
+[node name="iceBlock27" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(496, 400)
+
+[node name="iceBlock28" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(528, 400)
+
+[node name="iceBlock29" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(560, 400)
+
+[node name="iceBlock30" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(48, 400)
+
+[node name="iceBlock31" parent="." instance=ExtResource("13_rbavk")]
+position = Vector2(16, 400)
+
+[node name="waterBlock" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1103, 542)
+
+[node name="waterBlock2" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1071, 542)
+
+[node name="waterBlock3" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1039, 542)
+
+[node name="waterBlock19" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1103, 542)
+
+[node name="waterBlock20" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1071, 542)
+
+[node name="waterBlock22" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(733, 532)
+
+[node name="waterBlock23" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(701, 532)
+
+[node name="waterBlock24" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(733, 532)
+
+[node name="waterBlock25" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(701, 532)
+
+[node name="waterBlock34" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(89, 535)
+
+[node name="waterBlock35" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(37, 465)
+
+[node name="waterBlock26" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(666, 455)
+
+[node name="waterBlock27" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(634, 455)
+
+[node name="waterBlock28" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(666, 455)
+
+[node name="waterBlock29" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(634, 455)
+
+[node name="waterBlock30" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(739, 371)
+
+[node name="waterBlock31" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(707, 371)
+
+[node name="waterBlock32" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(739, 371)
+
+[node name="waterBlock33" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(707, 371)
+
+[node name="waterBlock21" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1039, 542)
+
+[node name="waterBlock4" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(951, 494)
+
+[node name="waterBlock5" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(919, 494)
+
+[node name="waterBlock6" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(887, 494)
+
+[node name="waterBlock7" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1101, 426)
+
+[node name="waterBlock8" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1069, 426)
+
+[node name="waterBlock9" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1037, 426)
+
+[node name="waterBlock10" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(949, 344)
+
+[node name="waterBlock11" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(917, 344)
+
+[node name="waterBlock12" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(885, 344)
+
+[node name="waterBlock13" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1103, 269)
+
+[node name="waterBlock14" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1071, 269)
+
+[node name="waterBlock15" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(1039, 269)
+
+[node name="waterBlock16" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(947, 204)
+
+[node name="waterBlock17" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(915, 204)
+
+[node name="waterBlock18" parent="." instance=ExtResource("15_hpgau")]
+position = Vector2(883, 204)
+
+[connection signal="body_entered" from="dragon0113" to="dragon0113" method="_on_body_entered"]
