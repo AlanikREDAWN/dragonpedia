@@ -118,37 +118,37 @@ func player_movement(delta):
 		
 		# face up
 		if direction2 == "Up":
-			print("up")
+			#print("up")
 			$AnimatedSprite2D.flip_h = false
 			$AnimatedSprite2D.play("player_walk_back")
 		
 		# face down
 		if direction2 == "Down":
-			print("down")
+			#print("down")
 			$AnimatedSprite2D.flip_h = false
 			$AnimatedSprite2D.play("player_walk_front")
 		
 		# face up-right
 		if direction2 == "UpRight":
-			print("up-right")
+			#print("up-right")
 			$AnimatedSprite2D.flip_h = true
 			$AnimatedSprite2D.play("player_walk_half_up")
 		
 		# face up-left
 		if direction2 == "UpLeft":
-			print("up-left")
+			#print("up-left")
 			$AnimatedSprite2D.flip_h = false
 			$AnimatedSprite2D.play("player_walk_half_up")
 		
 		# face down-right
 		if direction2 == "DownRight":
-			print("down-right")
+			#print("down-right")
 			$AnimatedSprite2D.flip_h = true
 			$AnimatedSprite2D.play("player_walk_half_down")
 		
 		# face down-left
 		if direction2 == "DownLeft":
-			print("down-left")
+			#print("down-left")
 			$AnimatedSprite2D.flip_h = false
 			$AnimatedSprite2D.play("player_walk_half_down")
 		
