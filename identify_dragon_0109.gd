@@ -15,6 +15,7 @@ func _ready() -> void:
 	
 	$dragon_sprite0109.visible = false
 	$dragon_sprite0113.visible = false
+	$dragon_sprite0015.visible = false
 	EventHandler.identify_started.connect(init)
 	#EventHandler.identify0109_started.connect(button)
 	#$Panel/identify_button.pressed.connect(_on_identify_button_pressed)
@@ -37,12 +38,20 @@ func init(character_name, dragonNumber):
 		$dragon_sprite0109.visible = true
 		
 		$dragon_sprite0113.visible = false
+		$dragon_sprite0015.visible = false
 		EventHandler.currentDragon = 0109
 	if dragonNumber == 0113:
 		$dragon_sprite0113.visible = true
 		
 		$dragon_sprite0109.visible = false
+		$dragon_sprite0015.visible = false
 		EventHandler.currentDragon = 0113
+	if dragonNumber == 0015:
+		$dragon_sprite0015.visible = true
+		
+		$dragon_sprite0113.visible = false
+		$dragon_sprite0109.visible = false
+		
 	print_debug("init")
 	visible = true
 	$AnimationPlayer.play("fade_in")
@@ -119,6 +128,10 @@ func _on_identify_button_pressed() -> void:
 		get_tree().change_scene_to_file("res://level2.tscn")
 		#get_parent().add_child(level1)
 		#get_parent().remove_child(self)
+	if EventHandler.currentDragon == 0015:
+		$"../../../../dragon0015".queue_free()
+		EventHandler.currentDragon = null
+		EventHandler.dragon0015 = true
 	
 	
 	
