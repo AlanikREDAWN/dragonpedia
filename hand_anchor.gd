@@ -5,7 +5,7 @@ extends Node2D
 
 @onready var cursor = get_node("Cursor")
 var mouse_pos = Vector2()
-const MOUSE_SPEED = 600.0
+const MOUSE_SPEED = 900.0
 @export var RADIUS = 70
 @export var DEAD_ZONE = 0.1
 #@onready var gameManager : gamemanager = get_parent() as gamemanager

@@ -243,6 +243,8 @@ func _physics_process(delta: float) -> void:
 #@onready var fireNode = null
 #@onready var iceNode = null
 func _ready() -> void:
+	await get_tree().physics_frame
+	print(gameManagerlevel.inputManager)
 
 	var parent = get_parent()
 	if parent:

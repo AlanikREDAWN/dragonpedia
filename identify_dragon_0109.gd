@@ -206,6 +206,7 @@ func _on_identify_button_pressed() -> void:
 		$"../../../../dragon0114".queue_free()
 		EventHandler.currentDragon = null
 		EventHandler.dragon0114 = true
+		get_tree().change_scene_to_file("res://level3.tscn")
 	if EventHandler.currentDragon == 0104:
 		$"../../../../dragon0104".queue_free()
 		EventHandler.currentDragon = null
