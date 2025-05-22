@@ -19,6 +19,7 @@ func _ready() -> void:
 	$dragon_sprite0032.visible = false
 	$dragon_sprite0115.visible = false
 	$dragon_sprite0114.visible = false
+	$dragon_sprite0104.visible = false
 	EventHandler.identify_started.connect(init)
 	#EventHandler.identify0109_started.connect(button)
 	#$Panel/identify_button.pressed.connect(_on_identify_button_pressed)
@@ -45,6 +46,7 @@ func init(character_name, dragonNumber):
 		$dragon_sprite0032.visible = false
 		$dragon_sprite0115.visible = false
 		$dragon_sprite0114.visible = false
+		$dragon_sprite0104.visible = false
 		EventHandler.currentDragon = 0109
 	if dragonNumber == 0113:
 		$dragon_sprite0113.visible = true
@@ -54,6 +56,7 @@ func init(character_name, dragonNumber):
 		$dragon_sprite0032.visible = false
 		$dragon_sprite0115.visible = false
 		$dragon_sprite0114.visible = false
+		$dragon_sprite0104.visible = false
 		EventHandler.currentDragon = 0113
 	if dragonNumber == 0015:
 		$dragon_sprite0015.visible = true
@@ -63,6 +66,7 @@ func init(character_name, dragonNumber):
 		$dragon_sprite0032.visible = false
 		$dragon_sprite0115.visible = false
 		$dragon_sprite0114.visible = false
+		$dragon_sprite0104.visible = false
 		EventHandler.currentDragon = 0015
 	if dragonNumber == 0032:
 		print_debug("dragon is 0032")
@@ -73,6 +77,7 @@ func init(character_name, dragonNumber):
 		$dragon_sprite0109.visible = false
 		$dragon_sprite0115.visible = false
 		$dragon_sprite0114.visible = false
+		$dragon_sprite0104.visible = false
 		EventHandler.currentDragon = 0032
 	if dragonNumber == 0115:
 		$dragon_sprite0115.visible = true
@@ -82,6 +87,7 @@ func init(character_name, dragonNumber):
 		$dragon_sprite0015.visible = false
 		$dragon_sprite0032.visible = false
 		$dragon_sprite0114.visible = false
+		$dragon_sprite0104.visible = false
 		EventHandler.currentDragon = 0115
 	if dragonNumber == 0114:
 		$dragon_sprite0114.visible = true
@@ -91,8 +97,18 @@ func init(character_name, dragonNumber):
 		$dragon_sprite0015.visible = false
 		$dragon_sprite0032.visible = false
 		$dragon_sprite0115.visible = false
-		$dragon_sprite0114.visible = false
+		$dragon_sprite0104.visible = false
 		EventHandler.currentDragon = 0114
+	if dragonNumber == 0104:
+		$dragon_sprite0104.visible = true
+		
+		$dragon_sprite0109.visible = false
+		$dragon_sprite0113.visible = false
+		$dragon_sprite0015.visible = false
+		$dragon_sprite0032.visible = false
+		$dragon_sprite0115.visible = false
+		$dragon_sprite0114.visible = false
+		EventHandler.currentDragon = 0104
 		
 	print_debug("init")
 	visible = true
@@ -190,6 +206,11 @@ func _on_identify_button_pressed() -> void:
 		$"../../../../dragon0114".queue_free()
 		EventHandler.currentDragon = null
 		EventHandler.dragon0114 = true
+	if EventHandler.currentDragon == 0104:
+		$"../../../../dragon0104".queue_free()
+		EventHandler.currentDragon = null
+		EventHandler.dragon0104 = true
+	
 	
 	
 	

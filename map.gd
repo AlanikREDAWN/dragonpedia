@@ -16,6 +16,10 @@ func _ready() -> void:
 		$dragon0032.queue_free()
 	if EventHandler.dragon0115 == true:
 		$dragon0115.queue_free()
+	if EventHandler.dragon0114 == true:
+		$dragon0114.queue_free()
+	if EventHandler.dragon0104 == true:
+		$dragon0104.queue_free()
 	$player/Camera2D/CanvasLayer/identify_dragon0109/Panel/identify_button.grab_focus()
 
 

@@ -1,4 +1,4 @@
-[gd_scene load_steps=45 format=4 uid="uid://cuedoio6xo5bq"]
+[gd_scene load_steps=48 format=4 uid="uid://cuedoio6xo5bq"]
 
 [ext_resource type="Texture2D" uid="uid://ccrg5myayyi1c" path="res://assets/spritesheet.png" id="1_6674o"]
 [ext_resource type="Script" path="res://map.gd" id="1_mpker"]
@@ -30,6 +30,8 @@
 [ext_resource type="Script" path="res://dragon_0115.gd" id="25_v8nfl"]
 [ext_resource type="Script" path="res://dragon_0114.gd" id="27_6snwl"]
 [ext_resource type="Texture2D" uid="uid://b4b3dmja3nqjh" path="res://assets/0114.png" id="27_hoa01"]
+[ext_resource type="Texture2D" uid="uid://5swqnqjka7d3" path="res://assets/0104.png" id="29_hmect"]
+[ext_resource type="Script" path="res://dragon_0104.gd" id="30_wah7e"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ghp5i"]
 texture = ExtResource("1_6674o")
@@ -986,6 +988,9 @@ radius = 60.0083
 [sub_resource type="CircleShape2D" id="CircleShape2D_uo2mo"]
 radius = 62.0081
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_o6ikc"]
+radius = 63.0079
+
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_mpker")
 
@@ -1138,6 +1143,11 @@ position = Vector2(534, 560)
 texture = ExtResource("27_hoa01")
 region_rect = Rect2(136, 556, 188, 346)
 
+[node name="dragon_sprite0104" type="Sprite2D" parent="player/Camera2D/CanvasLayer/identify_dragon0109"]
+position = Vector2(534, 560)
+texture = ExtResource("29_hmect")
+region_rect = Rect2(136, 556, 188, 346)
+
 [node name="near_trees" type="TextureRect" parent="player/Camera2D/CanvasLayer/identify_dragon0109"]
 layout_mode = 1
 anchors_preset = -1
@@ -1266,15 +1276,25 @@ texture = ExtResource("25_0o6oi")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="dragon0115"]
 shape = SubResource("CircleShape2D_itdnx")
 
-[node name="dragon0114" type="Area2D" parent="dragon0115"]
-position = Vector2(-944, -808)
+[node name="dragon0114" type="Area2D" parent="."]
+position = Vector2(-472, 360)
 script = ExtResource("27_6snwl")
 
-[node name="Sprite2D" type="Sprite2D" parent="dragon0115/dragon0114"]
+[node name="Sprite2D" type="Sprite2D" parent="dragon0114"]
 texture = ExtResource("27_hoa01")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="dragon0115/dragon0114"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dragon0114"]
 shape = SubResource("CircleShape2D_uo2mo")
+
+[node name="dragon0104" type="Area2D" parent="."]
+position = Vector2(-256, -200)
+script = ExtResource("30_wah7e")
+
+[node name="Sprite2D" type="Sprite2D" parent="dragon0104"]
+texture = ExtResource("29_hmect")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dragon0104"]
+shape = SubResource("CircleShape2D_o6ikc")
 
 [node name="InputManager" type="Node" parent="."]
 script = ExtResource("20_l3yew")
@@ -1290,4 +1310,5 @@ script = ExtResource("21_4oshc")
 [connection signal="body_entered" from="dragon0015" to="dragon0015" method="_on_body_entered"]
 [connection signal="body_entered" from="dragon0032" to="dragon0032" method="_on_body_entered"]
 [connection signal="body_entered" from="dragon0115" to="dragon0115" method="_on_body_entered"]
-[connection signal="body_entered" from="dragon0115/dragon0114" to="dragon0115/dragon0114" method="_on_body_entered"]
+[connection signal="body_entered" from="dragon0114" to="dragon0114" method="_on_body_entered"]
+[connection signal="body_entered" from="dragon0104" to="dragon0104" method="_on_body_entered"]

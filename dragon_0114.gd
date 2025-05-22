@@ -1,7 +1,7 @@
 extends Area2D
 
 var character_name : String = "Dragon"
-var dragonNumber : int = 0115
+var dragonNumber : int = 0114
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
