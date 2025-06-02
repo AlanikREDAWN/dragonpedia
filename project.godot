@@ -23,6 +23,7 @@ EventHandler="*res://event_handler.gd"
 
 window/stretch/mode="viewport"
 window/stretch/aspect="expand"
+mouse_cursor/custom_image="res://assets/Gem Icons 2x.png"
 
 [editor_plugins]
 

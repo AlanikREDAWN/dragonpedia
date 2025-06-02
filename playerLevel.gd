@@ -35,7 +35,7 @@ var move_threshold = 1
 var jumpspeed : float = 128
 var gravity : float = 9.81
 var vertical_velocity : float = 0
-var wall_jump_pushback = 100
+#var wall_jump_pushback = 100
 @onready var gameManagerlevel : gamemanagerlevel = get_parent() as gamemanagerlevel
 
 
@@ -135,13 +135,13 @@ func player_movement(delta):
 			#vertical_velocity += gravity * delta
 		#$AnimatedSprite2D.flip_h = false
 			$AnimatedSprite2D.play("player_idle_front")
-		if is_on_wall() and gameManagerlevel.inputManager.GetActionPressed("moveRight"):
-			velocity.y = JUMP_VELOCITY
-			velocity.x = -wall_jump_pushback
-		if is_on_wall() and gameManagerlevel.inputManager.GetActionPressed("moveLeft"):
-			velocity.y = JUMP_VELOCITY
-			velocity.x = wall_jump_pushback
-	
+		#if is_on_wall() and gameManagerlevel.inputManager.GetActionPressed("moveRight"):
+			#velocity.y = JUMP_VELOCITY
+			#velocity.x = -wall_jump_pushback
+		#if is_on_wall() and gameManagerlevel.inputManager.GetActionPressed("moveLeft"):
+			#velocity.y = JUMP_VELOCITY
+			#velocity.x = wall_jump_pushback
+	#
 	#if Input.is_action_pressed("right"):
 		##$AnimatedSprite2D.flip_h = true
 		##$AnimatedSprite2D.play("player_walk_half_up")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=30 format=4 uid="uid://rn6j3q77hsbk"]
+[gd_scene load_steps=31 format=4 uid="uid://rn6j3q77hsbk"]
 
 [ext_resource type="PackedScene" uid="uid://c0ysep3u4s68n" path="res://player.tscn" id="1_e5m8c"]
 [ext_resource type="Script" path="res://level_1.gd" id="1_r4oej"]
@@ -18,6 +18,7 @@
 [ext_resource type="Script" path="res://input_manager.gd" id="15_2tg4v"]
 [ext_resource type="Script" path="res://dragon_0109Level.gd" id="15_n3adl"]
 [ext_resource type="Script" path="res://controller_manager.gd" id="16_7bt1h"]
+[ext_resource type="PackedScene" uid="uid://ci3fiv2dprgfi" path="res://music_level.tscn" id="19_dn04f"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5t82b"]
 size = Vector2(60.8532, 164.775)
@@ -890,5 +891,8 @@ script = ExtResource("15_2tg4v")
 
 [node name="ControllerManager" type="Node" parent="InputManager"]
 script = ExtResource("16_7bt1h")
+
+[node name="musicLevel" parent="." instance=ExtResource("19_dn04f")]
+autoplay = false
 
 [connection signal="body_entered" from="dragon0109" to="dragon0109" method="_on_body_entered"]

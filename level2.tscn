@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=4 uid="uid://bbbd7ymgcm8tk"]
+[gd_scene load_steps=21 format=4 uid="uid://bbbd7ymgcm8tk"]
 
 [ext_resource type="Script" path="res://level_2.gd" id="1_q47rr"]
 [ext_resource type="PackedScene" uid="uid://c0ysep3u4s68n" path="res://player.tscn" id="1_rt6ix"]
@@ -15,6 +15,7 @@
 [ext_resource type="Script" path="res://controller_manager.gd" id="12_k2w0w"]
 [ext_resource type="PackedScene" uid="uid://1jwgvmrydgvi" path="res://ice_block.tscn" id="13_rbavk"]
 [ext_resource type="PackedScene" uid="uid://deaeu1xrfqc74" path="res://water_block.tscn" id="15_hpgau"]
+[ext_resource type="PackedScene" uid="uid://ci3fiv2dprgfi" path="res://music_level.tscn" id="16_gg41g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aep37"]
 size = Vector2(60.8532, 164.775)
@@ -458,5 +459,8 @@ position = Vector2(915, 204)
 
 [node name="waterBlock18" parent="." instance=ExtResource("15_hpgau")]
 position = Vector2(883, 204)
+
+[node name="musicLevel" parent="." instance=ExtResource("16_gg41g")]
+autoplay = false
 
 [connection signal="body_entered" from="dragon0113" to="dragon0113" method="_on_body_entered"]

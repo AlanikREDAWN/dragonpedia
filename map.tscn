@@ -1,4 +1,4 @@
-[gd_scene load_steps=48 format=4 uid="uid://cuedoio6xo5bq"]
+[gd_scene load_steps=49 format=4 uid="uid://cuedoio6xo5bq"]
 
 [ext_resource type="Texture2D" uid="uid://ccrg5myayyi1c" path="res://assets/spritesheet.png" id="1_6674o"]
 [ext_resource type="Script" path="res://map.gd" id="1_mpker"]
@@ -32,6 +32,7 @@
 [ext_resource type="Texture2D" uid="uid://b4b3dmja3nqjh" path="res://assets/0114.png" id="27_hoa01"]
 [ext_resource type="Texture2D" uid="uid://5swqnqjka7d3" path="res://assets/0104.png" id="29_hmect"]
 [ext_resource type="Script" path="res://dragon_0104.gd" id="30_wah7e"]
+[ext_resource type="PackedScene" uid="uid://b1v3n7nej8kjc" path="res://music.tscn" id="33_ybf3o"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ghp5i"]
 texture = ExtResource("1_6674o")
@@ -1301,6 +1302,9 @@ script = ExtResource("20_l3yew")
 
 [node name="ControllerManager" type="Node" parent="InputManager"]
 script = ExtResource("21_4oshc")
+
+[node name="music" parent="." instance=ExtResource("33_ybf3o")]
+process_mode = 3
 
 [connection signal="pressed" from="player/Camera2D/CanvasLayer/identify_dragon0109/Panel/identify_button" to="player/Camera2D/CanvasLayer/identify_dragon0109" method="_on_identify_button_pressed"]
 [connection signal="pressed" from="player/Camera2D/CanvasLayer/identify_dragon0109/Panel/leave_button" to="player/Camera2D/CanvasLayer/identify_dragon0109" method="_on_leave_button_pressed"]

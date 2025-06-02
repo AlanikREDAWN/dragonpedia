@@ -8,6 +8,9 @@ var move_threshold = 1
 var rotation_speed = 5
 #var inputManager : InputManager
 @onready var gameManager : gamemanager = get_parent() as gamemanager
+@onready var cursor = get_node("Cursor")
+var mouse_pos = Vector2()
+const MOUSE_SPEED = 200.0
 #@onready var direction = gameManager.inputManager.GetMovementVector()
 #@onready var gameManager = get_parent()
 
@@ -364,6 +367,18 @@ func player_movement(delta):
 	
 func _physics_process(delta: float) -> void:
 	player_movement(delta)
+	
+	#var mp = get_global_mouse_position()
+	#
+	#var left_stick_vector = Input.get_vector("mouseLeft", "mouseRight", "mouseUp", "mouseDown")
+	##print(left_stick_vector)
+	#
+	#get_viewport().warp_mouse(round(get_global_mouse_position() + left_stick_vector*MOUSE_SPEED*delta))
+	#pass
+	#var new_mouse_pos = get_global_mouse_position() + left_stick_vector * MOUSE_SPEED
+	
+	#get_viewport().warp_mouse(new_mouse_pos)
+	
 	#var direction = gameManager.inputManager.GetMovementVector()
 		#
 	#velocity = direction * SPEED
