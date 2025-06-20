@@ -14,3 +14,5 @@ Shoot Ice - E/Xbox right trigger
 Move mouse (on Xbox) - move right joystick
 Click/Accept (on Xbox) - A button
 Restart level - Y/Xbox Y
+
+asset credits: https://masuone.itch.io/dragons-pack and https://scrabling.itch.io/pixel-isometric-tiles
